@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/flights")
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "*")
 public class FlightController {
 
     private final FlightRepository flightRepository;

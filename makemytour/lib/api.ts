@@ -102,14 +102,9 @@ export const editflight = async (
   return res.json()
 }
 export const getflights = async () => {
-  const res = await fetch(`${BASE_URL}/flights`)
-
-  if (!res.ok) {
-    throw new Error("Failed to fetch flights")
-  }
-
-  return res.json()
-}
+  const res = await fetch(`${BASE_URL}/flights`);
+  return res.json();
+};
 export const deleteflight = async (id: string) => {
 
   const res = await fetch(`${BASE_URL}/flights/delete/${id}`, {
